@@ -1,0 +1,22 @@
+
+.article-card-api .card-title{
+    font-size: 1.5rem;
+}
+.article-card-api .card-text{
+    font-size: 2.3rem;
+}
+.article-card-api .date{
+    font-size: 1.6rem;
+}
+.article-card-api .date svg{
+    font-size: 1.8rem;
+}
+.article-card-api .list-group-item{
+    font-size: 1.6rem;
+}
+.article-card-api .list-group-item svg{
+    font-size: 1.8rem;
+}
+.article-card-api .list-group-item button,.article-card .list-group-item a{
+    font-size: 1.3rem;
+}

@@ -1,0 +1,107 @@
+* {
+    font-size: 8px;
+}
+
+.layout {
+    box-shadow: inset 0px -1px 0px 0px #E9EAF0;
+}
+
+.layout .logo {
+    font-size: 3.2rem;
+    color: var(--dark-black);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.layout .logo img {
+    width: 4rem;
+    height: 4rem;
+}
+
+.layout p {
+    font-size: 1.6rem;
+    color: var(--grey-700);
+    font-weight: 400;
+    margin-bottom: 0rem;
+}
+
+.layout1 {
+    display: flex;
+    justify-content: center;
+}
+
+.layout2 {
+    display: flex;
+    justify-content: start;
+}
+
+.layout .dropdown button,
+.detailed-article .dropdown button {
+    padding: 0rem;
+    border: unset;
+}
+
+.layout .dropdown button::after,
+.detailed-article .dropdown button::after {
+    display: none;
+}
+
+.layout .dropdown span,
+.detailed-article .dropdown span {
+    color: var(--grey-700);
+}
+
+.layout .dropdown .image {
+    border-radius: 50%;
+    width: 4.8rem;
+    height: 4.8rem;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.layout .dropdown .dropdown-menu,
+.detailed-article .dropdown .dropdown-menu {
+    border: unset;
+    background-color: #F8F8F8;
+    box-shadow: 0rem 0.4rem 2.2rem 0rem #00000026;
+    border-bottom: 3px solid var(--orange);
+    border-radius: 0rem;
+    padding: 1.3rem;
+    transform: translate3d(-29px, 40.8px, 0px) !important;
+}
+
+.detailed-article .dropdown .dropdown-menu {
+    transform: translate3d(25px, 0px, 0px) !important;
+}
+
+.layout .dropdown .dropdown-menu a,
+.detailed-article .dropdown .dropdown-menu a {
+    border-bottom: 1px solid #0000000A;
+    padding: 0.8rem 9rem 0.8rem 0.8rem;
+    font-size: 1.5rem;
+    color: #333333;
+    font-weight: 400;
+    position: relative;
+}
+
+.layout .dropdown .dropdown-menu a:active,
+.detailed-article .dropdown .dropdown-menu a:active {
+    background-color: var(--orange);
+    color: white;
+}
+
+.layout .dropdown .dropdown-menu a:hover::before,
+.detailed-article .dropdown .dropdown-menu a:hover::before {
+    content: "";
+    background-color: var(--orange);
+    width: 2px;
+    height: 60%;
+    position: absolute;
+    left: 0rem;
+}
+
+/* .layout .dropdown .dropdown-menu a:hover{
+    border-left: 2px solid var(--orange);
+} */

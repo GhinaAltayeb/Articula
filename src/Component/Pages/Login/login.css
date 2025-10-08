@@ -1,0 +1,188 @@
+.login h2 {
+    font-size: 4rem;
+    color: var(--dark-black);
+    font-weight: 600;
+    text-align: center;
+}
+
+.login .left {
+    height: calc(100vh - 65px);
+    background-position: bottom;
+    background-color: var(--light-purple);
+    background-image: url(/public/images/login.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.login .right {
+    margin-top: auto;
+    margin-bottom: auto;
+    padding-left: 13.6rem;
+    padding-right: 30rem;
+}
+
+form label,
+.login .checkbox-input label a {
+    font-size: 1.9rem;
+    color: var(--dark-black);
+    font-weight: 400;
+}
+
+.login input {
+    padding: 1.2rem 1.8rem;
+    color: var(--dark-black);
+    font-size: 1.8rem;
+    border-radius: unset;
+}
+
+form textarea {
+    resize: none;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    font-size: 1.8rem;
+    color: var(--grey-500);
+    font-weight: 400;
+}
+
+.login .right .checkbox-input input {
+    margin: 0rem;
+    margin-right: 1rem;
+    padding: 0rem;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: unset;
+}
+
+.login .right .checkbox-input label {
+    color: var(--grey-700);
+}
+
+.login .right .checkbox-input label a {
+    color: #564FFD;
+    text-decoration: none;
+}
+
+.form-check {
+    padding-left: 0rem;
+}
+
+.eye {
+    background-color: unset;
+    border: unset;
+    position: absolute;
+    top: 50%;
+    right: 1.2rem;
+    cursor: pointer;
+}
+
+svg.eye {
+    font-size: 2.6rem;
+    color: #4E5566;
+}
+
+.sign-in-with span {
+    color: var(--grey-500);
+    font-size: 1.4rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 0rem 0.8rem;
+}
+
+.sign-in-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.4rem;
+
+}
+
+.sign-in-links a {
+    border: 1px solid var(--grey-100);
+    text-decoration: none;
+    transition: all 0.3s linear;
+}
+
+.sign-in-links a svg {
+    width: 40px;
+    height: 40px;
+    font-size: 2rem;
+
+}
+
+.sign-in-links a img,
+.sign-in-links a svg {
+    border-right: 1px solid var(--grey-100);
+    padding: 1.2rem;
+    transition: all 0.3s linear;
+
+}
+
+.sign-in-links a div {
+    font-size: 1.4rem;
+    text-align: center;
+    color: var(--dark-black);
+    width: 100%;
+}
+
+.sign-in-links a.facebook:hover {
+    border-color: rgb(66, 103, 178);
+}
+
+.sign-in-links a.facebook:hover svg {
+    border-right: 1px solid rgb(66, 103, 178);
+}
+
+.sign-in-links a.google:hover img {
+    border-right: 1px solid #f14336;
+}
+
+.sign-in-links a.apple:hover svg {
+    border-right: 1px solid black;
+}
+
+.sign-in-links a.google:hover {
+    border-color: #f14336;
+}
+
+.sign-in-links a.apple:hover {
+    border-color: black;
+}
+
+@media ((min-width:993px) and (max-width:1333px)) {
+    .login .right {
+        padding-left: 10rem;
+        padding-right: 20rem;
+    }
+}
+
+@media ((min-width:0) and (max-width:992px)) {
+
+    .login .layout,
+    .login .right {
+        padding: 5rem 10rem;
+    }
+}
+
+@media ((min-width:0) and (max-width:768px)) {
+
+    .login .layout,
+    .login .right {
+        padding: 2rem 5rem;
+    }
+}
+
+@media ((min-width:0) and (max-width:563px)) {
+
+    .login .layout,
+    .login .right {
+        padding: 2rem 2rem;
+    }
+
+}

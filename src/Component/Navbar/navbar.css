@@ -1,0 +1,58 @@
+.navbar{
+    background-color: var(--dark-black);
+}
+.navbar .nav-pages{
+    gap: 2.2rem;
+}
+.navbar .nav-pages a{
+    color: var(--grey-500);
+    padding: 1.9rem !important;
+    font-size: 1.6rem;
+    font-weight: 500;
+    transition: all 0.2s linear;
+}
+.navbar .nav-pages a span{
+    transition: all 0.2s linear;
+}
+.navbar .nav-pages a:hover,.navbar .nav-pages a.active{
+    color: white !important;
+    box-shadow: inset 0px 2.5px 0px 0px var(--orange);
+}
+.navbar .nav-pages a:hover span,.navbar .nav-pages a.active span{
+    color: white !important;
+}
+
+.navbar .icons svg{
+    color: white;
+    font-size: 2rem;
+    transition: all 0.2s linear;
+}
+.navbar .icons svg:hover{
+    color: var(--orange);
+    /* filter: drop-shadow(0px 0px 4px rgba(255,255,255,0.6)); */
+}
+.offcanvas{
+    padding: 2rem;
+    z-index: 1555;
+}
+.offcanvas .btn-close{
+    background-color: aliceblue;
+}
+.offcanvas .nav-pages a:hover,
+.offcanvas .nav-pages a.active{
+    box-shadow: inset 2px 0px 0px 0px var(--orange);
+
+}
+.bar{
+    background-color: unset !important;
+    border: unset !important;
+}
+.bar svg{
+    font-size: 2rem;
+}
+.layout-nav{
+        box-shadow: inset 0px -1px 0px 0px #E9EAF0;
+}
+.layout-nav .layout-nav{
+    box-shadow: none;
+}

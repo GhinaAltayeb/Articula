@@ -1,0 +1,192 @@
+.footer .first,
+.footer .second,
+.footer .third {
+    padding-left: 30rem;
+    padding-right: 30rem;
+    background-color: var(--dark-black);
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    box-shadow: 0px -1px 0px 0px #363B4780;
+}
+
+.footer .first h2,
+.footer .first span {
+    color: white;
+    text-align: left;
+    font-size: 4rem;
+    font-weight: 600;
+}
+
+.footer .first span {
+    color: var(--orange);
+}
+
+.footer .first p {
+    font-size: 1.6rem;
+    color: var(--grey-300);
+    font-weight: 400;
+}
+
+.footer .second {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+}
+
+.footer .second .logo {
+    color: white;
+    margin-bottom: 1.5rem;
+    font-size: 3.6rem;
+    text-decoration: none;
+}
+
+.footer .second p {
+    color: var(--grey-500);
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.footer .second .icons {
+    display: grid;
+    grid-template-columns: repeat(5, 4.6rem);
+    gap: 1.2rem;
+}
+
+.footer .second .icon {
+    padding: 1.4rem;
+    background-color: #363B4766;
+    text-align: center;
+}
+
+.footer .second .icons .icon:hover {
+    background-color: var(--orange);
+    box-shadow: 0rem 0.6rem 2rem 0rem #CC522B80;
+}
+
+.footer .second svg {
+    color: white;
+    font-size: 1.7rem;
+}
+
+.footer .second ul {
+    padding-left: 1rem;
+}
+
+.footer .second ul h6 {
+    font-size: 2rem;
+    font-weight: 500;
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+.footer .second ul a,
+.footer2.third ul a {
+    color: var(--grey-500);
+    font-size: 1.8rem;
+    font-weight: 400;
+    text-decoration: none;
+    display: flex !important;
+    padding: 0.6rem 0rem;
+    width: fit-content;
+    transition: all 0.5s linear;
+}
+
+.footer .second ul a svg,
+.footer2.third ul a svg {
+    display: none;
+    transition: all 0.4s linear;
+}
+
+.footer .second ul a:hover {
+    border-bottom: 1px solid var(--orange);
+}
+
+.footer .second ul.hover a:hover svg,
+.footer2.third ul a:hover svg {
+    display: inline;
+    /* margin-left: 1rem; */
+    font-size: 1.3rem;
+}
+
+.footer .second ul .app {
+    padding: 0.8rem 1.5rem;
+    background-color: #363B4766;
+}
+
+.footer .second ul .app svg {
+    display: inline;
+    font-size: 3.3rem;
+}
+
+.footer .second ul .app img {
+    width: 2.74rem;
+}
+
+.footer .second ul a.app {
+    width: 15rem;
+}
+
+.footer .second ul .app h5 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: white;
+}
+
+.footer .second ul .app p {
+    margin-bottom: 0rem;
+    font-size: 1rem;
+    color: var(--grey-300);
+    font-weight: 400;
+}
+
+.footer .third {
+    padding-top: 2.4rem;
+    padding-bottom: 2.4rem;
+}
+
+.footer .third p,
+.footer2.third p,
+.footer2.third p a {
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--grey-500);
+    margin-bottom: 0rem;
+}
+
+.footer2.third {
+    padding: 2.4rem 30rem;
+}
+
+.footer2.third p,
+.footer2.third p a {
+    font-size: 1.8rem;
+}
+
+.footer2.third p a {
+    text-decoration: none;
+    color: var(--dark-black);
+}
+
+.footer2 p,
+.footer2 ul {
+    width: fit-content;
+    margin-bottom: 0rem;
+}
+
+.footer2.third ul a {
+    color: var(--dark-black);
+    margin-right: 2.4rem;
+    padding: 0rem;
+    display: inline-flex !important;
+}
+@media ((min-width:993px) and (max-width:1333px)){
+    .footer2.third{
+        padding: 2.4rem 15rem;
+    }
+}
+@media ((min-width:0px) and (max-width:992px)){
+    .footer2.third{
+        padding: 2.4rem 2rem;
+    }
+}

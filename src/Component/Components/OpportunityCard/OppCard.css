@@ -1,0 +1,49 @@
+.opp-card{
+    height: 17.7rem;
+    border: 1px solid var(--grey-100) !important ;
+    border-radius: unset;
+    transition: all 0.3s linear;
+}
+.opp-card:hover{
+    box-shadow: 0rem 10px 35px 3px #00000026;
+}
+.opp-card .card-title div{
+    padding: 0.4rem 0.4rem;
+    width: fit-content;
+    text-align: center;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+.opp-card .card-title p{
+    color: var(--dark-black);
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+.opp-card .card-title p span{
+    color: var(--grey-400);
+    text-transform: capitalize;
+}
+.opp-card .card-text{
+    color: var(--dark-black);
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 0rem;
+}
+.opp-card .exp{
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--grey-700);
+}
+.opp-card .list-group-flush{
+    border-top: 1px solid var(--grey-100);
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+}
+.opp-card .list-group-item svg{
+    font-size: 1.9rem;
+}
+.opp-card .list-group-item div{
+    color:var(--grey-700) !important;
+    font-size: 1.6rem;
+    font-weight: 400;
+}

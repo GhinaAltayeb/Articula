@@ -1,0 +1,94 @@
+.testi-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* Let Bootstrap align-stretch do the work */
+}
+
+.testi-card svg {
+    color: var(--orange);
+    font-size: 3rem;
+}
+
+.testi-card .text-p {
+    flex: 1;
+    /* overflow: hidden; */
+    max-height: 200px;
+    position: relative;
+}
+
+.testi-card .text-p p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    color: var(--dark-black);
+    font-size: 2rem;
+    font-weight: 400;
+    text-align: center;
+    transition: all 0.3s linear;
+}
+
+.testi-card .text-p p:hover {
+    display: flex;
+}
+
+.testi-card .text {
+    padding: 2.4rem;
+    background-color: var(--grey-50);
+    margin-bottom: 2rem;
+    position: relative;
+    /* height: 208px; */
+}
+
+.testi-card .text:before {
+    position: absolute;
+    content: " ";
+    width: 0;
+    height: 0;
+    border-left: 11px solid transparent;
+    border-right: 11px solid transparent;
+    border-top: 14px solid var(--grey-50);
+    bottom: -13px;
+    left: 48%;
+}
+
+.testi-card .author h6 {
+    color: var(--dark-black);
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.testi-card .author p,
+.testi-card .author span {
+    color: var(--grey-600);
+    font-size: 1.6rem;
+    font-weight: 400;
+}
+
+/* .testi-card .author span{
+    color: #564ffd;
+    font-weight: 500;
+    margin-left: 0.5rem;
+} */
+.testi-card div.image {
+    border-radius: 50%;
+    width: 6rem;
+    height: 6rem;
+    position: absolute;
+    z-index: 100;
+    top: -3rem;
+    background-size: cover;
+    margin-bottom: 1rem;
+}
+
+.testi-card .rate svg {
+    font-size: 2rem;
+}
+
+.testi-card .rate span {
+    color: var(--grey-700);
+    font-weight: 500;
+    font-size: 1.8rem;
+}

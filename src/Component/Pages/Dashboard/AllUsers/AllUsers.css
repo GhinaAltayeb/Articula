@@ -1,0 +1,230 @@
+.allUsers .items-select {
+    font-size: 2rem;
+    color: var(--dark-black);
+}
+
+.allUsers .items-select select {
+    border: 1px solid #ddd;
+    background-color: white;
+    color: #333;
+    margin: 0 5px;
+    font-size: 2rem;
+    padding-right: 3rem;
+}
+
+.allUsers .items-select select option {
+    font-size: 2rem;
+}
+
+.allUsers .loader {
+    left: 55%;
+}
+
+.addUserForm .form-grid {
+    display: grid;
+    grid-template-columns: 49% 49%;
+    gap: 2%;
+}
+
+.addUserForm .eye {
+    top: 58%;
+}
+
+.tag-badge {
+    display: inline-block;
+    background: #e9ecef;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin: 2px;
+    font-size: 0.75rem;
+    color: #495057;
+}
+
+table .content-preview {
+    max-height: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    font-size: 2rem;
+    line-height: 1.4;
+}
+
+table .text-muted {
+    font-size: 2rem;
+}
+
+.html-content-preview p {
+    margin-bottom: 0.5rem;
+}
+
+.html-content-preview h1,
+.html-content-preview h2,
+.html-content-preview h3 {
+    font-size: 1rem;
+    margin: 0.3rem 0;
+    font-weight: bold;
+}
+
+.html-content-preview ul,
+.html-content-preview ol {
+    padding-left: 1rem;
+    margin: 0.3rem 0;
+}
+
+.dt-layout-full {
+    width: 100%;
+}
+
+table.dataTable tr {
+    text-align: center;
+}
+
+table.dataTable tr.child ul {
+    width: 100%;
+}
+
+table.dataTable tr.child ul li {
+    text-align: start;
+}
+
+table.dataTable thead th {
+    font-weight: 600;
+    padding: 10px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+table.dataTable thead th span {
+    font-size: 2.8rem;
+}
+
+table.dataTable tbody td,
+table.dataTable thead th {
+    border-right: 1px solid #e0e0e0;
+}
+
+table.dataTable tbody td:last-child,
+table.dataTable thead th:last-child {
+    border-right: none;
+}
+
+
+
+.styled-table tbody tr:nth-child(even) {
+    background: #f6f6f6;
+}
+
+.styled-table tbody td {
+    padding: 8px;
+    vertical-align: middle;
+    font-size: 2rem;
+    color: var(--dark-black);
+}
+
+.styled-table .btn {
+    /* margin-right: 4px;
+    font-size: 2rem; */
+    padding: 0rem 1rem;
+}
+
+.dt-layout-row:first-child {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.dt-layout-row:first-child .dt-layout-cell.dt-layout-end {
+    order: 1;
+}
+
+.dt-layout-row:first-child .dt-layout-cell.dt-layout-start {
+    order: 2;
+}
+
+.dt-layout-row {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.dt-info {
+    font-size: 2rem;
+    color: #666;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.dt-paging-button {
+    padding: 3px 10px;
+    margin: 0 4px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: var(--orange);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.dt-paging-button:hover {
+    background-color: #e0e0e0;
+    border-color: #999;
+}
+
+.dt-paging-button.current {
+    background-color: var(--orange);
+    color: white !important;
+    border-color: var(--orange);
+    font-weight: 600;
+}
+
+.dt-paging-button.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter {
+    margin-bottom: 12px;
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 0.5rem !important;
+    display: inline-block;
+    background-color: unset;
+}
+.edit-btn:active,
+.delete-btn:active{
+    border: unset !important;
+}
+
+.edit-btn svg,
+.delete-btn svg {
+    font-size: 2.5rem;
+    color: #333;
+    transition: all 0.2s linear;
+    pointer-events: none;
+}
+
+.edit-btn:hover svg {
+    color: #1470da;
+}
+
+.delete-btn:hover svg {
+    color: #e24444;
+}
+
+/* 
+@media ((min-width:0) and (max-width:772px)) {
+    .dt-layout-full {
+        overflow-x: scroll;
+    }
+} */

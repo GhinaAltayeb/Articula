@@ -1,0 +1,100 @@
+.jobs .hero{
+    padding: 0rem 30rem;
+}
+.jobs .hero .right{
+    height: 60rem;
+    background-position: left;
+    background-size: cover;
+}
+.jobs .hero .left h3{
+    margin-bottom: 3.2rem;
+}
+.jobs .hero .left p{
+    margin-bottom: 3.2rem;
+}
+.jobs .motive-section{
+    padding: 8rem 30rem ;
+    background-color: var(--grey-50);
+}
+.jobs .motive-section .right{
+    padding-left: 13rem;
+}
+.jobs .motive-section .right .motive1{
+    padding: 3.2rem;
+    background-color: white;
+}
+.jobs .motive-section .right .motive1 .circle{
+    background-color: var(--success-500);
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    padding: 0.8rem 0.8rem;
+}
+.jobs .motive-section .right .motive1 .circle svg{
+    font-size: 2rem;
+    color: white;
+}
+.jobs .motive-section .right .motive1 h6{
+    font-size: 1.8rem;
+    color: var(--dark-black);
+    font-weight: 500;
+}
+.jobs .motive-section .right .motive1 p{
+    font-size: 1.6rem;
+    color: var(--grey-600);
+    font-weight: 400;
+}
+.benefit-section .benefit-div{
+    padding: 3.2rem;
+    flex-direction: column;
+    gap: 3rem !important;
+}
+.benefit-section .benefit-div .img-card{
+    width: 7rem;
+}
+.position-section{
+    padding: 11.2rem 30rem 16.1rem 30rem;
+    background-color: var(--grey-50);
+}
+@media ((min-width:993px) and (max-width:1333px)){
+    .position-section,.jobs .motive-section{
+        padding: 8rem 15rem !important;
+    }
+    .jobs .motive-section .right{
+        padding-left: 3rem;
+    }
+}
+@media ((min-width:0) and (max-width:992px)){
+    .jobs .hero{
+        padding: 0rem 2rem !important;
+    }
+    .jobs .motive-section {
+        padding: 6rem 2rem;
+    }
+    .position-section{
+        padding: 8rem 2rem;
+    }
+    .jobs .motive-section .right{
+        padding-left: 0rem;
+    }
+}
+@media ((min-width:768px) and (max-width:1200px)) {
+    .jobs .motive-section .right{
+        padding-left: 3rem;
+    }
+}
+
+@media ((min-width:0) and (max-width:768px)) {
+    .position-section .opp-card {
+        height: auto;
+    }
+}
+@media ((min-width:0) and (max-width:563px)) {
+    .benefit-section .benefit-div{
+        flex-direction: row;
+        padding: 2rem;
+    }
+    .benefit-section .benefit-div .img-card{
+        width: 8rem;
+    }
+}

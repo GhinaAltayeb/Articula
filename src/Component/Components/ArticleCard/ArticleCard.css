@@ -1,0 +1,53 @@
+.article-card{
+    border: unset;
+    padding-bottom: 0.5rem;
+    position: relative;
+}
+.article-card .card-img-top{
+    height: 189px;
+}
+.article-card .card-title{
+    padding: 0.4rem 0.4rem;
+    width: fit-content;
+    text-align: center;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+.article-card .card-title-badge{
+    display: inline-block;
+    margin-right: 1rem;
+}
+.article-card .card-text{
+    color: var(--dark-black);
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+.article-card .date{
+    color: white;
+    font-size: 1.3rem;
+    background-color: #00000061;
+    padding: 0.3rem 0.5rem;
+    width: max-content;
+    position: absolute;
+    right: 0rem;
+    top: 0.9rem;
+}
+.article-card .date svg{
+    color: var(--orange);
+    font-size: 1.6rem;
+    margin-right: 0.7rem;
+}
+.article-card .list-group-item{
+    color: #7B7B7B;
+    font-size: 1.4rem;
+    border-top: 1px solid var(--grey-100);
+}
+.article-card .list-group-item svg{
+    color: var(--orange);
+    font-size: 1.6rem;
+    margin-right: 0.45rem;
+}
+.article-card .list-group-item button,.article-card .list-group-item a{
+    padding: 0.5rem 1rem;
+    font-size: 1.3rem;
+}

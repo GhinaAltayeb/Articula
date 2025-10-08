@@ -1,0 +1,49 @@
+.my-articles {
+    padding: 4rem 30rem;
+}
+
+.my-articles .filtering input {
+    width: 35rem;
+    font-size: 2rem;
+}
+
+.my-articles .filtering select {
+    padding-right: 3.5rem;
+    padding-left: 1rem;
+    font-size: 1.9rem;
+}
+
+.my-articles .filtering select option {
+    font-size: 1.7rem;
+}
+
+.close-icon {
+    font-size: 3rem;
+    top: 12%;
+    right: 0.5rem;
+    position: absolute;
+    color: var(--dark-black);
+    cursor: pointer;
+}
+.close-icon:hover{
+    color: var(--orange);
+}
+/* .my-articles .article-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+} */
+.row-gap-40 {
+    row-gap: 4rem;
+}
+
+@media ((min-width:993px) and (max-width:1333px)) {
+    .my-articles {
+        padding: 8rem 15rem;
+    }
+}
+
+@media ((min-width:0px) and (max-width:992px)) {
+    .my-articles {
+        padding: 4rem 2rem;
+    }
+}

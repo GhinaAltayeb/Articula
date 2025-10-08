@@ -1,0 +1,17 @@
+.funfact-card img{
+    width: 4rem ;
+    height: 4rem ;
+}
+.funfact-card h3{
+    font-size: 3.2rem;
+    color: var(--dark-black);
+    font-weight: 600;
+}
+.funfact-card span{
+    font-size: 1.8rem;
+    color: var(--grey-700);
+    font-weight: 400;
+}
+.fun-border{
+    border-top: 1px solid #E9EAF0;
+}

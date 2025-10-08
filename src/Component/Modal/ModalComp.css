@@ -1,0 +1,47 @@
+
+.modal-content .modal-title{
+    font-size: 3rem;
+}
+.modal-content .btn-close{
+    font-size: 1.5rem;
+}
+.modal-content label{
+    font-size: 2.3rem;
+}
+.modal-content input,.modal-content textarea,.modal-content select{
+    font-size: 2rem;
+}
+.modal-content select option{
+    font-size: 2rem;
+}
+/* .modal-content .modal-footer button{
+    font-size: 1.5rem;
+} */
+.modal-content .file-container{
+    display: grid;
+    grid-template-columns: 10rem 1fr;
+    gap: 2rem;
+}
+.modal-content .file-container label{
+    font-size: 1.8rem;
+    margin-bottom: auto;
+}
+.modal-content .image-holder{
+    background-color: #E2E6EC;
+    border-radius: 5px;
+    height: 10rem;
+    width: 10rem;
+}
+.modal-content .image-holder .altimage{
+    width: 4.2rem;
+    height: 3.5rem;
+}
+.modal-content .checkbox-input .form-check:first-child {
+    margin-left: 3.2rem;
+}
+@media ((min-width:0) and (max-width:772px)){ 
+    .modal{
+        padding-left: 11rem;
+        padding-right: 2rem;
+    }
+}

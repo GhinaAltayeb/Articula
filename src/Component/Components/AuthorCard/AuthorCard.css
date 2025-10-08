@@ -1,0 +1,15 @@
+.card{
+    border: none;
+}
+.author-card div{
+    border-radius: 50%;
+    font-size: 2.4rem;
+    padding: 0.8rem 2.2rem;
+    font-weight: 600;
+    
+}
+.author-card p{
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--dark-black);
+}

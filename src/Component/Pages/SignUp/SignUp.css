@@ -1,0 +1,73 @@
+.signup .left {
+    background-image: url(./images/signup.png);
+    height: auto;
+    background-position: center;
+}
+
+.signup .right {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+}
+
+.signup .form-grid {
+    display: grid;
+    grid-template-columns: 49% 49%;
+    gap: 2%;
+}
+
+.signup .file-container {
+    display: grid;
+    grid-template-columns: 10rem 1fr;
+    gap: 2rem;
+}
+
+.signup .image-holder {
+    background-color: #E2E6EC;
+    border-radius: 5px;
+    height: 10rem;
+    width: 10rem;
+}
+
+.signup .image-holder .altimage {
+    width: 4.2rem;
+    height: 3.5rem;
+}
+
+.file-div {
+    background-color: var(--primary-100);
+    border-radius: 5px;
+    padding: 1rem;
+    border: unset;
+}
+
+.file-div .file-label {
+    border: 1px solid var(--orange);
+    background-color: unset;
+    color: var(--orange);
+    font-weight: 500;
+    font-size: 1.6rem;
+    padding: 1rem 2rem;
+    margin-bottom: 0rem;
+    cursor: pointer;
+    margin-right: 2.8rem;
+}
+
+.file-div span {
+    color: #3C3C3C;
+    font-size: 1.7rem;
+    font-weight: 400;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.form-check-input[type=radio] {
+    padding: 0rem;
+    margin-left: 0rem;
+    margin-right: 1rem;
+}
+
+@media ((min-width:768px) and (max-width:992px)) {
+    .signup .right {
+        padding: 2rem 5rem;
+    }
+}

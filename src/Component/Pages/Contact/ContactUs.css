@@ -1,0 +1,142 @@
+.contact-us .hero {
+    padding-top: 3.2rem;
+    padding-bottom: 0rem;
+    box-shadow: inset 0px -1px 0 0 #FFDDD1;
+}
+
+.contact-us .hero img {
+    height: 54rem;
+    width: 76rem;
+}
+
+.contact-us .hero .right {
+    height: 52rem;
+    background-position: left;
+    background-size: cover;
+}
+
+.contact-us .hero p {
+    margin-bottom: 2.4rem;
+}
+
+.branches,
+.contact-form {
+    padding: 8rem 30rem;
+}
+
+.map-section {
+    background-image: url(./images/map.png);
+    height: 38rem;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.contact-form {
+    background-color: var(--grey-50);
+}
+
+.contact-form .grid {
+    display: grid;
+    grid-template-columns: 53rem 64rem;
+    gap: 13rem;
+}
+
+.contact-form p {
+    font-size: 2.4rem;
+    font-weight: 400;
+    color: var(--dark-black);
+}
+
+.contact-form .details {
+    padding-bottom: 3.2rem;
+    padding-top: 3.2rem;
+    border-bottom: 1px solid var(--grey-100);
+}
+
+.contact-form .details:nth-child(1) {
+    padding-top: 0rem;
+}
+
+.contact-form .details p {
+    font-size: 1.8rem;
+}
+
+.contact-form .details span {
+    font-size: 1.8rem;
+    color: var(--orange);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.contact-form .form {
+    padding: 4rem;
+    background-color: white;
+}
+
+.contact-form .form h3 {
+    color: var(--dark-black);
+    font-size: 2.8rem;
+    font-weight: 400;
+    margin-bottom: 1.2rem;
+}
+
+.contact-form .form p {
+    color: var(--grey-500);
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 0rem;
+}
+
+.contact-form form input,
+.contact-form form textarea {
+    padding: 1.2rem 1.8rem;
+    color: var(--dark-black);
+    font-size: 1.8rem;
+    border-radius: unset;
+}
+
+.contact-form form button svg {
+    order: 2;
+    font-size: 2rem;
+    margin-left: 0.5rem;
+}
+
+@media ((min-width:993px) and (max-width:1333px)){
+    .branches,
+    .contact-us .contact-form {
+        padding: 8rem 15rem !important;
+    }
+    .contact-form .grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+    }
+}
+@media ((min-width:0) and (max-width:992px)) {
+    .branches,
+    .contact-form {
+        padding: 4rem 2rem !important;
+    }
+    .contact-form .grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-us .hero .right {
+        background-position: center;
+    }
+    .map-section{
+        background-size: cover;
+    }
+}
+
+@media ((min-width:0) and (max-width:768px)) {}
+
+
+@media ((min-width:0) and (max-width:563px)) {
+    .branch-card {
+        height: 53rem !important;
+        background-position: top;
+    }
+    .row-gap-40{
+        row-gap: 2rem;
+    }
+
+}

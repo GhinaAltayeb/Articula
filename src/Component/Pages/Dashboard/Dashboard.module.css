@@ -1,0 +1,166 @@
+.dashboard_page {
+    padding: 2rem;
+    margin: 0 auto;
+}
+
+.title {
+    color: var(--dark-black);
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 4rem;
+}
+
+.statsContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.statCard{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 2rem;
+    /* flex: 1; */
+    background: white;
+    padding: 2.5rem 3.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.statCard img {
+    width: 5rem;
+}
+
+.statCard h2 {
+    font-size: 3rem;
+    margin-bottom: 0rem;
+    color: var(--orange);
+}
+
+.statIcon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.statValue {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #444;
+}
+
+.UserImage {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+}
+
+.UserImage img {
+    border-radius: 50%;
+}
+
+.recentSection {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.recentSection p {
+    font-size: 2rem;
+    margin-bottom: 0rem;
+    overflow-wrap: break-word;
+}
+
+.recentSection span {
+    font-size: 2rem;
+}
+
+.recentSection strong {
+    font-size: 2rem;
+    color: var(--dark-black);
+}
+
+.recentSection h2 {
+    margin-top: 0;
+    color: #444;
+    font-size: 3rem;
+}
+
+.recentItem {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #eee;
+    list-style: none;
+}
+
+.recentItem:last-child {
+    border-bottom: none;
+}
+
+
+.chartContainer ,.chartContainer2{
+    width: 100%;
+    height: 400px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.chartContainer2 ul {
+    display: flex !important;
+    flex-wrap: wrap;
+    margin-bottom: 44rem !important;
+    margin-left: 1rem !important;
+}
+
+
+tspan {
+    font-size: 1.5rem;
+}
+
+.circleChart span {
+    font-size: 3rem;
+}
+
+.recharts-wrapper {
+    display: grid;
+    grid-template-columns: 90% 10%;
+}
+
+/* Loading and Error States */
+.loading,
+.error {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+}
+
+.error {
+    color: #f44336;
+}
+
+
+
+@media ((min-width:0) and (max-width:768px)) {
+
+    /* .recentContainer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 3rem;
+    } */
+    .statsContainer {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 3rem;
+    }
+}
+
+@media ((min-width:0) and (max-width:563px)) {
+    .statsContainer {
+        display: grid;
+        grid-template-columns: 1fr;
+        row-gap: 3rem;
+    }
+
+}
