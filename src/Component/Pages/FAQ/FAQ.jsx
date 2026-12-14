@@ -8,7 +8,7 @@ import Form from 'react-bootstrap/Form';
 
 
 import './FAQ.css'
-import Menu from './menu';
+import Menu from './Menu.jsx';
 import Accordios from './Accordios';
 import { MainBtn } from '../../Components/Button/MainBtn'
 import Footer from '../../Layout/Footer/Footer';
