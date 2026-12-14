@@ -308,9 +308,9 @@ function SignUp() {
                                     <div className=' file-container '>
                                         <div className='image-holder d-flex align-items-center justify-content-center'>
                                             {formData.user_picture ? (
-                                                <img src={URL.createObjectURL(formData.user_picture)} alt="/Articula/images/image.png" style={{ maxWidth: '100%', height: '100%' }} />
+                                                <img src={URL.createObjectURL(formData.user_picture)} alt="/images/image.png" style={{ maxWidth: '100%', height: '100%' }} />
                                             ) : (
-                                                <img className='altimage' src='/Articula/images/image.png' />
+                                                <img className='altimage' src='/images/image.png' />
                                             )
                                             }
                                         </div>
@@ -377,19 +377,19 @@ function SignUp() {
                                         )}
                                     </Form.Group>
 
-                                    <MainBtn image="/Articula/images/ArrowRight.png" styleCus={{ padding: '1rem 2.2rem' }} classname="main-btn-2" title={(loading) ? 'Creating Account...' : 'Create Account'} disabled={loading || formData.name.length < 5 || formData.pass.length < 6} />
+                                    <MainBtn image="/images/ArrowRight.png" styleCus={{ padding: '1rem 2.2rem' }} classname="main-btn-2" title={(loading) ? 'Creating Account...' : 'Create Account'} disabled={loading || formData.name.length < 5 || formData.pass.length < 6} />
                                 </div>
                                 {/* {(errors.apiError) ? <div style={{ color: '#c90000' }}>{errors.apiError}</div> : ''} */}
                             </Row>
                         </Form>
                         <div className='sign-in-with'>
                             <div className='position-relative mb-5'>
-                                <img src="/Articula/images/Devider.png" alt="" />
+                                <img src="/images/Devider.png" alt="" />
                                 <span>Sign Up with</span>
                             </div>
                             <div className='sign-in-links '>
                                 <a href='' className='d-flex align-items-center google'>
-                                    <img src="/Articula/images/google.png" alt="" />
+                                    <img src="/images/google.png" alt="" />
                                     <div>Google</div>
                                 </a>
                                 <a href='' className='d-flex align-items-center facebook'>

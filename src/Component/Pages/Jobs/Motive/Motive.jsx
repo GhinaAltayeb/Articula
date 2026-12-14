@@ -19,7 +19,7 @@ function Motive() {
             <Container className=' d-flex flex-column row-gap-40'>
                 <Row className='row-gap-5'>
                     <Col md={6}>
-                        <img src="/Articula/images/motive.png" alt="" />
+                        <img src="/images/motive.png" alt="" />
                     </Col>
                     <Col md={6} className='right d-flex flex-column row-gap-40'>
                         <div className="title">

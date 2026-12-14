@@ -415,7 +415,7 @@ export default function AllArticles() {
                                                 ) : (
                                                     <img
                                                         className='altimage'
-                                                        src='/Articula/images/image.png'
+                                                        src='/images/image.png'
                                                         alt="Default profile"
                                                     />
                                                 )}
@@ -598,7 +598,7 @@ export default function AllArticles() {
                                                 ) : (
                                                     <img
                                                         className='altimage'
-                                                        src='/Articula/images/image.png'
+                                                        src='/images/image.png'
                                                         alt="Default profile"
                                                     />
                                                 )}

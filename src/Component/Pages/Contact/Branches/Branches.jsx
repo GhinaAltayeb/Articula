@@ -15,26 +15,26 @@ function Branches() {
                 </Row>
                 <Row className='row-gap-4'>
                     <BranchCard details={{
-                        image:"/Articula/images/branch1.png",
+                        image:"/images/branch1.png",
                         subtitle:"mAIN BRANCHE",
                         title:"Damascus, Syria",
                         paragraph1:"Lorem Ipsum doller",
                         paragraph2: " Duis aute irure, No. 6548"
                     }}/>
                     <BranchCard details={{
-                        image:"/Articula/images/branch2.jpg",
+                        image:"/images/branch2.jpg",
                         title:"Amman, Jordan",
                         paragraph1:"Lorem Ipsum doller",
                         paragraph2: " Duis aute irure, No. 6548"
                     }}/>
                     <BranchCard details={{
-                        image:"/Articula/images/branch3.jpg",
+                        image:"/images/branch3.jpg",
                         title:"Istanbul, Turkey",
                         paragraph1:"Lorem Ipsum doller",
                         paragraph2: " Duis aute irure, No. 6548"
                     }}/>
                     <BranchCard details={{
-                        image:"/Articula/images/branch4.jpg",
+                        image:"/images/branch4.jpg",
                         title:"Dubai. UAE",
                         paragraph1:"Lorem Ipsum doller",
                         paragraph2: " Duis aute irure, No. 6548"

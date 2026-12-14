@@ -465,7 +465,7 @@ function MyAccount() {
                                                             ) : (
                                                                 <img
                                                                     className='altimage'
-                                                                    src='/Articula/images/image.png'
+                                                                    src='/images/image.png'
                                                                     alt="Default profile"
                                                                 />
                                                             )}

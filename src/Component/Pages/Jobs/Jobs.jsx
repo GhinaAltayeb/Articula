@@ -22,7 +22,7 @@ function Jobs() {
                 prevPath:"/"
             }}/>
             <Hero details={{
-                    backimage:"/Articula/images/jobshero.png",
+                    backimage:"/images/jobshero.png",
                     subTitle:"Join the most incredible & creative team.",
                     paragraph:"Proin gravida enim augue, dapibus ultrices eros feugiat et. Pellentesque bibendum orci felis, sit amet efficitur felis lacinia ac. Mauris gravida justo ac nunc consectetur.",
                     firstwidth:"6",

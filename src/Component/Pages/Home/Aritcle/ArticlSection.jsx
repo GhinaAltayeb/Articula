@@ -109,15 +109,15 @@ function ArticlSection() {
                     <Col className='article-grid' md={12}>
 
                         {!fetchLoading && !fetchError && (articlesHtml)}
-                        {/* <ArticleCard image="/Articula/images/Course Images (1).png" bgcolor="var(--secondary-100)" color="var(--secondary-700)" title="Development" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (2).png" bgcolor="var(--success-100)" color="var(--success-700)" title="Business" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (3).png" bgcolor="var(--secondary-100)" color="var(--secondary-700)" title="Marketing" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (4).png" bgcolor="var(--error-100)" color="var(--error-700)" title="IT & Software" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (5).png" bgcolor="var(--warning-100)" color="var(--warning-700)" title="Music" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (6).png" bgcolor="var(--secondary-100)" color="var(--secondary-700)" title="Marketing" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (7).png" bgcolor="var(--success-100)" color="var(--success-700)" title="Health & Fitness" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (8).png" bgcolor="var(--primary-100)" color="var(--primary-700)" title="Design" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
-                        <ArticleCard image="/Articula/images/Course Images (9).png" bgcolor="var(--warning-100)" color="var(--warning-700)" title="Lifestyle" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" /> */}
+                        {/* <ArticleCard image="/images/Course Images (1).png" bgcolor="var(--secondary-100)" color="var(--secondary-700)" title="Development" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (2).png" bgcolor="var(--success-100)" color="var(--success-700)" title="Business" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (3).png" bgcolor="var(--secondary-100)" color="var(--secondary-700)" title="Marketing" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (4).png" bgcolor="var(--error-100)" color="var(--error-700)" title="IT & Software" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (5).png" bgcolor="var(--warning-100)" color="var(--warning-700)" title="Music" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (6).png" bgcolor="var(--secondary-100)" color="var(--secondary-700)" title="Marketing" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (7).png" bgcolor="var(--success-100)" color="var(--success-700)" title="Health & Fitness" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (8).png" bgcolor="var(--primary-100)" color="var(--primary-700)" title="Design" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" />
+                        <ArticleCard image="/images/Course Images (9).png" bgcolor="var(--warning-100)" color="var(--warning-700)" title="Lifestyle" desc="2021 Complete Python Bootcamp From Zero to Hero..." author="Mohammad Issa" /> */}
                     </Col>
                 </Row>
             </Container>

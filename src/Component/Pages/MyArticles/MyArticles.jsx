@@ -361,7 +361,7 @@ function MyArticles() {
                         ) : (
                           <img
                             className='altimage'
-                            src='/Articula/images/image.png'
+                            src='/images/image.png'
                             alt="Default profile"
                           />
                         )}
@@ -554,7 +554,7 @@ function MyArticles() {
                         ) : (
                           <img
                             className='altimage'
-                            src='/Articula/images/image.png'
+                            src='/images/image.png'
                             alt="Default profile"
                           />
                         )}

@@ -18,16 +18,16 @@ function OurGallery() {
                         </Col>
                         <Col className='right row-gap-4 d-flex flex-column align-items-end' lg="9" xl={8}>
                             <div className='first d-flex flex-wrap flex-md-nowrap justify-content-center align-items-end gap-4'>
-                                <img src="/Articula/images/gallery1.png" alt="" />
-                                <img src="/Articula/images/gallery2.png" alt="" />
-                                <img src="/Articula/images/gallery3.png" alt="" />
+                                <img src="/images/gallery1.png" alt="" />
+                                <img src="/images/gallery2.png" alt="" />
+                                <img src="/images/gallery3.png" alt="" />
                             </div>
                             <div className='second d-none d-md-flex gap-4'>
-                                <img src="/Articula/images/gallery4.png" alt="" />
-                                <img src="/Articula/images/gallery5.png" alt="" />
+                                <img src="/images/gallery4.png" alt="" />
+                                <img src="/images/gallery5.png" alt="" />
                                 <div className='third d-flex flex-column justify-content-between'>
-                                    <img src="/Articula/images/gallery6.png" alt="" />
-                                    <img src="/Articula/images/gallery7.png" alt="" />
+                                    <img src="/images/gallery6.png" alt="" />
+                                    <img src="/images/gallery7.png" alt="" />
                                 </div>
 
                             </div>

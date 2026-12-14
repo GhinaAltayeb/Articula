@@ -27,7 +27,7 @@ function OppCard(props) {
                         </Card.Body>
                         <ListGroup className="list-group-flush">
                             <ListGroup.Item className="ps-4 ps-4 ps-lg-5 pe-lg-5 d-flex flex-column flex-md-row row-gap-3 justify-content-between align-items-md-center">
-                                <div className='d-flex gap-2 align-items-center'><img src="/Articula/images/parttime.png" alt="" />{props.prop1}</div>
+                                <div className='d-flex gap-2 align-items-center'><img src="/images/parttime.png" alt="" />{props.prop1}</div>
                                 <div className='d-flex gap-2 align-items-center'><FiBarChart style={{color:"var(--error-500)"}} /> {props.prop2}</div>
                                 <div className='d-flex gap-2 align-items-center'><IoTimeOutline style={{color:"#23BD33"}} /> {props.prop3}</div>
                             </ListGroup.Item>

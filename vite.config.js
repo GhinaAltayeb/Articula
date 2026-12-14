@@ -7,7 +7,7 @@ export default defineConfig({
   build: {
     chunkSizeWarningLimit: 1000, // Increase to 1000 kB
   },
-  base: "/Articula",
+  base: process.env.GITHUB_PAGES === "true" ? "/Articula/" : "/",
   // server: {
   //   hmr: false // Disable Hot Module Replacement
   // }

@@ -8,7 +8,7 @@ function OurMission() {
             <Container className=''>
                     <Row>
                         <Col className=" left" md="6">
-                            <img src="/Articula/images/ourmission.png" alt="" />
+                            <img src="/images/ourmission.png" alt="" />
                         </Col>
                         <Col className='right mt-auto mb-auto' md="6">
                             <h6>OUR ONE BILLION MISSION</h6>

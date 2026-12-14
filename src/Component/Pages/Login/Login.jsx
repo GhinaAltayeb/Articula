@@ -164,7 +164,7 @@ const Login = () => {
             <Layout title="Create account" para="Don’t have account?" path="/signup" leftclass="justify-content-center" rightclass="justify-content-center" />
             <div className=" d-flex">
                 <Col md={5} className='left'>
-                    {/* <img src="/Articula/images/login.png" alt="" /> */}
+                    {/* <img src="/images/login.png" alt="" /> */}
                 </Col>
                 <Col md={7} className='right'>
                     <div className='d-flex flex-column gap-5'>
@@ -201,7 +201,7 @@ const Login = () => {
                                         }} />
                                 </Form.Group>
 
-                                <MainBtn type='submit' image="/Articula/images/ArrowRight.png" styleCus={{ padding: '1rem 5.6rem' }} classname="main-btn-2" title={(loading) ? 'Signing in ...' : 'Sign In'} disabled={loading} />
+                                <MainBtn type='submit' image="/images/ArrowRight.png" styleCus={{ padding: '1rem 5.6rem' }} classname="main-btn-2" title={(loading) ? 'Signing in ...' : 'Sign In'} disabled={loading} />
                                 {/* || formData.name.length < 6 || formData.pass.length < 6 */}
                             </div>
                             {/* {(error) ? <div style={{ color: '#c90000' }}>{error}</div> : ''} */}
@@ -209,12 +209,12 @@ const Login = () => {
                         </Form>
                         <div className='sign-in-with'>
                             <div className='position-relative mb-5'>
-                                <img src="/Articula/images/Devider.png" alt="" />
+                                <img src="/images/Devider.png" alt="" />
                                 <span>Sign In with</span>
                             </div>
                             <div className='sign-in-links '>
                                 <a href='' className='google d-flex align-items-center'>
-                                    <img src="/Articula/images/google.png" alt="" />
+                                    <img src="/images/google.png" alt="" />
                                     <div>Google</div>
                                 </a>
                                 <a href='' className='facebook d-flex align-items-center'>
