@@ -24,7 +24,7 @@ function ContactUs() {
                 prevPath:"/"
             }}/>
             <Hero details={{
-                    backimage:"./images/contacthero.png",
+                    backimage:"/Articula/images/contacthero.png",
                     subTitle:"Connect with us",
                     paragraph:"Want to chat? We’d love to hear from you! Get in touch with our Customer Success Team to inquire about speaking events, advertising rates, or just say hello.",
                     firstwidth:"5",

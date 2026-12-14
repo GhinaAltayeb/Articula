@@ -15,14 +15,14 @@ function CompanySection(props) {
                     </Col>
                     <Col md={8} className='d-flex flex-wrap'>
                         <Row className='row-gap-3'>
-                            <CompanyCard image="./images/company1.png"/>
-                            <CompanyCard image="./images/company2.png"/>
-                            <CompanyCard image="./images/company3.png"/>
-                            <CompanyCard image="./images/company4.png"/>
-                            <CompanyCard image="./images/company5.png"/>
-                            <CompanyCard image="./images/company6.png"/>
-                            <CompanyCard image="./images/company7.png"/>
-                            <CompanyCard image="./images/company8.png"/>
+                            <CompanyCard image="/Articula/images/company1.png"/>
+                            <CompanyCard image="/Articula/images/company2.png"/>
+                            <CompanyCard image="/Articula/images/company3.png"/>
+                            <CompanyCard image="/Articula/images/company4.png"/>
+                            <CompanyCard image="/Articula/images/company5.png"/>
+                            <CompanyCard image="/Articula/images/company6.png"/>
+                            <CompanyCard image="/Articula/images/company7.png"/>
+                            <CompanyCard image="/Articula/images/company8.png"/>
                         </Row>
                     </Col>
                 </Row>
@@ -33,27 +33,27 @@ function CompanySection(props) {
             <Container >
                 <Row className='fun-fact'>
                     <FunFactCard details={{
-                        image:"./images/funfact1.png",
+                        image:"/Articula/images/funfact1.png",
                         number:"67.1k",
                         text:"Students"
                     }}/>
                     <FunFactCard details={{
-                        image:"./images/funfact2.png",
+                        image:"/Articula/images/funfact2.png",
                         number:"26k",
                         text:"Certified Instructor"
                     }}/>
                     <FunFactCard details={{
-                        image:"./images/funfact3.png",
+                        image:"/Articula/images/funfact3.png",
                         number:"72",
                         text:"Country Language"
                     }}/>
                     <FunFactCard details={{
-                        image:"./images/funfact4.png",
+                        image:"/Articula/images/funfact4.png",
                         number:"99.9%",
                         text:"Success Rate"
                     }}/>
                     <FunFactCard details={{
-                        image:"./images/funfact5.png",
+                        image:"/Articula/images/funfact5.png",
                         number:"57",
                         text:"Trusted Companies"
                     }}/>

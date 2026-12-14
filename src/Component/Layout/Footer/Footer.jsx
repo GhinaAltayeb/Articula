@@ -34,7 +34,7 @@ function Footer() {
                 <Row className=' justify-content-between row-gap-5'>
                     <Col className='' md={4}>
                         <NavLink to="/" className="logo d-flex align-items-center justify-content-start gap-2" >
-                            <img src="./images/GraduationCap.png" alt="" /> Articula
+                            <img src="/Articula/images/GraduationCap.png" alt="" /> Articula
                         </NavLink>
                         <p className='col-md-10'>Aliquam rhoncus ligula est, non pulvinar elit convallis nec. Donec mattis odio at.</p>
                         <div className='col-md-8 icons'>
@@ -84,7 +84,7 @@ function Footer() {
                                     </div>
                                 </NavLink>
                                 <NavLink className="d-flex app align-items-center gap-3 " to="/">
-                                    <img src="./images/playstore.png" alt="" />
+                                    <img src="/Articula/images/playstore.png" alt="" />
                                     <div>
                                         <p>Download now</p>
                                         <h5>App Store</h5>

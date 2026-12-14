@@ -118,7 +118,7 @@ function Layout(props) {
             <div className='layout d-flex justify-content-between flex-row pt-4 pb-4'>
                 <Col md={5} className={`d-flex ${props.leftclass}`}>
                     <NavLink to="/" className="logo d-flex align-items-center justify-content-center gap-2" >
-                        <img src="./images/GraduationCap.png" alt="" /> Articula
+                        <img src="/Articula/images/GraduationCap.png" alt="" /> Articula
                     </NavLink>
                 </Col>
                 {loggedIn ?
@@ -126,7 +126,7 @@ function Layout(props) {
                         <Dropdown className=''>
                             <Dropdown.Toggle className='d-flex align-items-center gap-3' variant="" id="dropdown-basic">
                                 <span>{name}</span>
-                                <div className='image' style={{ backgroundImage: `url(${userImage ? userImage : './images/profile.png'})` }}>
+                                <div className='image' style={{ backgroundImage: `url(${userImage ? userImage : '/Articula/images/profile.png'})` }}>
                                 </div>
                             </Dropdown.Toggle>
                             <Dropdown.Menu>

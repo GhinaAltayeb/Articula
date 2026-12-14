@@ -62,8 +62,8 @@ function Sidebar({ children }) {
       const action = isCollapsed ? 'add' : 'remove';
       console.log(action)
       sidebar.current.classList[action]('collapsed');
-      content.current.classList[action]('collapsed');
       dashboard.current.classList[action]('collapsed');
+      content.current.classList[action]('collapsed');
     }
   }, [isCollapsed]);
 
@@ -92,7 +92,7 @@ function Sidebar({ children }) {
         <div className='d-flex justify-content-between align-items-center sidebar-link-logo'>
           <div className="logo d-flex align-items-center gap-3">
             <Nav.Link data-tooltip="Articula" style={{ color: 'black' }} as={Link} to="/">
-              <img src="./images/GraduationCap.png" alt="" />
+              <img src="/Articula/images/GraduationCap.png" alt="" />
             </Nav.Link>
             <h4>Articula</h4>
           </div>

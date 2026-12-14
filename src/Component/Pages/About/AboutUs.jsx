@@ -24,7 +24,7 @@ function AboutUs() {
                 prevPath:"/"
             }}/>
             <Hero details={{
-                image:"./images/abouthero.png",
+                image:"/Articula/images/abouthero.png",
                 mainTitle:"2011-2025",
                 subTitle:"We share knowledge with the world",
                 paragraph:"Interdum et malesuada fames ac ante ipsum primis in faucibus. Praesent fermentum quam mauris. Fusce tempor et augue a aliquet. Donec non ipsum non risus egestas tincidunt at vitae nulla.  ",

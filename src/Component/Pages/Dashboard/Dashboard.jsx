@@ -168,9 +168,9 @@ const Dashboard = () => {
                 ];
 
                 const mockUsers = [
-                    { id: 1, name: 'Emma Watson', joinDate: '2023-05-12', image: './images/topwriter1.png' },
-                    { id: 2, name: 'Chris Evans', joinDate: '2023-05-08', image: './images/topwriter2.png' },
-                    { id: 3, name: 'Tom Holland', joinDate: '2023-05-01', image: './images/topwriter3.png' }
+                    { id: 1, name: 'Emma Watson', joinDate: '2023-05-12', image: '/Articula/images/topwriter1.png' },
+                    { id: 2, name: 'Chris Evans', joinDate: '2023-05-08', image: '/Articula/images/topwriter2.png' },
+                    { id: 3, name: 'Tom Holland', joinDate: '2023-05-01', image: '/Articula/images/topwriter3.png' }
                 ];
 
                 setArticles(mockArticles);
@@ -208,25 +208,25 @@ const Dashboard = () => {
                         <StatCard
                             title="Total Articles"
                             value="30+"
-                            icon="./images/news-report.png"
+                            icon="/Articula/images/news-report.png"
                             color="var(--primary-700)"
                         />
                         <StatCard
                             title="Total Users"
                             value="40+"
-                            icon="./images/users.png"
+                            icon="/Articula/images/users.png"
                             color="#5c1d06"
                         />
                         <StatCard
                             title="Job Opportunities"
                             value="50+"
-                            icon="./images/job.png"
+                            icon="/Articula/images/job.png"
                             color="var(--primary-700)"
                         />
                         <StatCard
                             title="Trusted Companies"
                             value="50+"
-                            icon="./images/company.png"
+                            icon="/Articula/images/company.png"
                             color="#5c1d06"
                         />
                     </Row>
@@ -312,9 +312,9 @@ const Dashboard = () => {
                                                         ? (
                                                             user.user_picture.match(/src="([^"]+)"/)
                                                                 ? `https://tamkeen-dev.com${user.user_picture.match(/src="([^"]+)"/)[1]}`
-                                                                : "./images/profile.png"
+                                                                : "/Articula/images/profile.png"
                                                         )
-                                                        : "./images/profile.png"
+                                                        : "/Articula/images/profile.png"
                                                 } alt="" />
                                         </div>
                                         <div className='d-flex flex-column'>

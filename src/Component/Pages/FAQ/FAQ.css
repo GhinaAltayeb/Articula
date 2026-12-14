@@ -83,12 +83,12 @@
 .faq-section .accordion .accordion-item .accordion-button.collapsed::after {
     width: 3rem;
     height: 3rem;
-    background-image: url(./images/arrow.png) !important;
+    background-image: url(/Articula/images/arrow.png) !important;
     background-position: center;
     background-size: cover;
 }
 .faq-section .accordion-button:not(.collapsed)::after{
-    background-image: url(./images/whitearrow.png) !important;
+    background-image: url(/Articula/images/whitearrow.png) !important;
     width: 3rem;
     height: 3rem;
     background-position: center;

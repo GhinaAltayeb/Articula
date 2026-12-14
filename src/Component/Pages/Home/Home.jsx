@@ -37,7 +37,7 @@ function Home() {
                     </div>
                 </Col>
                 <Col className='position-absolute d-none d-lg-flex top-0 bottom-0 end-0' lg={6}>
-                    <img className='h-100 w-100' src="./images/homehero.png" alt="" />
+            <img className='h-100 w-100' src="/Articula/images/homehero.png" alt="" />
                 </Col>
           </Container>
         </div>

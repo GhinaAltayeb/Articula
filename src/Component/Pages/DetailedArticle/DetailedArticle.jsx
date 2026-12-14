@@ -229,7 +229,7 @@ function DetailedArticle() {
                                 <Dropdown className=''>
                                     <Dropdown.Toggle className='d-flex align-items-center gap-3' variant="" id="dropdown-basic">
                                         <span><HiOutlineDotsVertical /></span>
-                                        <div className='image' style={{ backgroundImage: "url(./images/Avatar.png)" }}>
+                                        <div className='image' style={{ backgroundImage: "url(/Articula/images/Avatar.png)" }}>
                                         </div>
                                     </Dropdown.Toggle>
                                     <Dropdown.Menu>
@@ -284,7 +284,7 @@ function DetailedArticle() {
                                                     ) : (
                                                         <img
                                                             className='altimage'
-                                                            src='./images/image.png'
+                                                            src='/Articula/images/image.png'
                                                             alt="Default profile"
                                                         />
                                                     )}

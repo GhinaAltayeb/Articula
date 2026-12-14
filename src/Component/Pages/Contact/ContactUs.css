@@ -25,7 +25,7 @@
 }
 
 .map-section {
-    background-image: url(./images/map.png);
+    background-image: url(/Articula/images/map.png);
     height: 38rem;
     background-size: cover;
     background-repeat: no-repeat;

@@ -62,7 +62,7 @@ function TopWriterSection() {
                     >
                         <SwiperSlide>
                             <TopWriterCard details={{
-                                image:"./images/topwriter1.png",
+                                image:"/Articula/images/topwriter1.png",
                                 title:"Devon Lane",
                                 desc:"Finance Expert",
                                 rate:"4.6",
@@ -71,7 +71,7 @@ function TopWriterSection() {
                         </SwiperSlide>
                         <SwiperSlide>
                             <TopWriterCard details={{
-                                image:"./images/topwriter2.png",
+                                image:"/Articula/images/topwriter2.png",
                                 title:"Darrell Steward",
                                 desc:"Digital Product",
                                 rate:"4.9",
@@ -80,7 +80,7 @@ function TopWriterSection() {
                         </SwiperSlide>
                         <SwiperSlide>
                             <TopWriterCard details={{
-                                image:"./images/topwriter3.png",
+                                image:"/Articula/images/topwriter3.png",
                                 title:"Jane Cooper",
                                 desc:"UI/UX Designer",
                                 rate:"4.8",
@@ -89,7 +89,7 @@ function TopWriterSection() {
                         </SwiperSlide>
                         <SwiperSlide>
                             <TopWriterCard details={{
-                                image:"./images/topwriter4.png",
+                                image:"/Articula/images/topwriter4.png",
                                 title:"Albert Flores",
                                 desc:"Managment",
                                 rate:"4.7",
@@ -98,7 +98,7 @@ function TopWriterSection() {
                         </SwiperSlide>
                         <SwiperSlide>
                             <TopWriterCard details={{
-                                image:"./images/topwriter5.png",
+                                image:"/Articula/images/topwriter5.png",
                                 title:"Kathryn Murphy",
                                 desc:"Lead Developer",
                                 rate:"4.2",
@@ -107,7 +107,7 @@ function TopWriterSection() {
                         </SwiperSlide>
                         <SwiperSlide>
                             <TopWriterCard details={{
-                                image:"./images/topwriter5.png",
+                                image:"/Articula/images/topwriter5.png",
                                 title:"Kathryn Murphy",
                                 desc:"Lead Developer",
                                 rate:"4.2",

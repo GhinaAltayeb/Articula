@@ -4,42 +4,42 @@ import Col from 'react-bootstrap/Col';
 import CatCard from '../../../Components/CategoryCard/CatCard';
 function Benefit() {
     const cards=[{
-        image:"./images/benefit1.png" ,
+        image:"/Articula/images/benefit1.png" ,
         bgcolor:"var(--primary-100)",
         title:"Healthy Food & Snacks",
     },
     {
-        image:"./images/benefit2.png" ,
+        image:"/Articula/images/benefit2.png" ,
         bgcolor:"var(--secondary-100)",
         title:"Personal Career Growth",
     },
     {
-        image:"./images/benefit3.png" ,
+        image:"/Articula/images/benefit3.png" ,
         bgcolor:"var(--success-100)",
         title:"Personal Career Growth",
     },
     {
-        image:"./images/benefit4.png" ,
+        image:"/Articula/images/benefit4.png" ,
         bgcolor:"var(--warning-100)",
         title:"Personal Career Growth",
     },
     {
-        image:"./images/benefit5.png" ,
+        image:"/Articula/images/benefit5.png" ,
         bgcolor:"var(--success-100)",
         title:"Personal Career Growth",
     },
     {
-        image:"./images/benefit6.png" ,
+        image:"/Articula/images/benefit6.png" ,
         bgcolor:"var(--warning-100)",
         title:"Personal Career Growth",
     },
     {
-        image:"./images/benefit7.png" ,
+        image:"/Articula/images/benefit7.png" ,
         bgcolor:"var(--grey-50)",
         title:"Personal Career Growth",
     },
     {
-        image:"./images/benefit8.png" ,
+        image:"/Articula/images/benefit8.png" ,
         bgcolor:"var(--secondary-100)",
         title:"Personal Career Growth",
     }]

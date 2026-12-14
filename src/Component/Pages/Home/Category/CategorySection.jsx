@@ -17,50 +17,50 @@ function CategorySection() {
                 </Row>
                 <Row className='row-gap-4'>
                     <CatCard details={{
-                        image:"./images/Cpu.png" ,
+                        image:"/Articula/images/Cpu.png" ,
                         bgcolor:"var(--light-purple)",
                         title:"Label",
                         number:"63,476 Articles"
                     }} />
                     <CatCard details={{
-                        image:"./images/Handshake.png" ,
+                        image:"/Articula/images/Handshake.png" ,
                         bgcolor:"var(--success-100)",
                         title:"Business",
                         number:"52,822 Articles"
                     }}/>
                     <CatCard details={{
-                        image:"./images/CreditCard.png" ,
+                        image:"/Articula/images/CreditCard.png" ,
                         bgcolor:"var(--warning-100)",
                         title:"Finance & Accounting",
                         number:"33,841 Articles"
                     }}/>
                     <CatCard details={{
-                        image:"./images/ChartBarHorizontal.png",
+                        image:"/Articula/images/ChartBarHorizontal.png",
                         bgcolor:"var(--error-100)",
                         title:"IT & Software",
                         number:"22,649 Articles" 
                     }}/>
                     <CatCard details={{
-                        image:"./images/BugDroid.png",
+                        image:"/Articula/images/BugDroid.png",
                         imgbgcolor:"var(--orange) !important",
                         bgcolor:"white",
                         title:"Personal Development",
                         number:"20,126 Articles" 
                     }}/>
                     <CatCard details={{
-                        image:"./images/Receipt.png",
+                        image:"/Articula/images/Receipt.png",
                         bgcolor:"var(--grey-50)",
                         title:"Office Productivity",
                         number:"13,932 Articles"
                     }} />
                     <CatCard details={{
-                        image:"./images/MegaphoneSimple.png",
+                        image:"/Articula/images/MegaphoneSimple.png",
                         bgcolor:"var(--light-purple)",
                         title:"Marketing",
                         number:"12,068 Articles" 
                     }}/>
                     <CatCard details={{
-                        image:"./images/Camera.png",
+                        image:"/Articula/images/Camera.png",
                         bgcolor:"var(--grey-50)",
                         title:"Photography & Video",
                         number:"6,196 Articles" 
