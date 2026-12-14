@@ -12,7 +12,7 @@ import Col from 'react-bootstrap/Col';
 import Form from 'react-bootstrap/Form';
 import { IoEyeOutline } from "react-icons/io5";
 import './MyAccount.css'
-import '../Login/Login.css'
+import '../Login/login.css'
 import '../SignUp/SignUp.css'
 import { useUser } from '../../../UseConext/UserContext';
 import { FaUserEdit } from "react-icons/fa";
